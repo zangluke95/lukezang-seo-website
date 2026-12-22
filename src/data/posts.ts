@@ -221,13 +221,13 @@ Engaging deeply with music doesn't just make you a better artist; it fundamental
   {
     id: 'building-react-portfolio-vite',
     title: 'Building a Lightning Fast Portfolio with React & Vite',
-    excerpt: 'A technical breakdown of deploying high-performance static sites, optimizing for Core Web Vitals, and preparing for Google AdSense.',
+    excerpt: 'A technical breakdown of deploying high-performance static sites and optimizing for Core Web Vitals.',
     date: 'December 20, 2023',
     readTime: '10 min read',
     content: `
 When it comes to building a personal portfolio, developers have a paradox of choice. Do you use a heavy framework like Next.js? A static generator like Astro? Or stick to vanilla HTML/JS? For my portfolio, I chose the sweet spot: **React paired with Vite**, styled utilizing **Tailwind CSS**. 
 
-In this article, I'll break down why this stack is ideal for performance, how to structure the project, and crucial steps to ensure your site is eligible for monetization platforms like Google AdSense.
+In this article, I'll break down why this stack is ideal for performance and how to structure the project.
 
 ## Why Vite Over Create React App?
 
@@ -277,20 +277,13 @@ export default function App() {
 
 Tailwind shifts the paradigm from semantic class names (\`class="my-button"\`) to utility classes (\`class="px-4 py-2 bg-blue-500 rounded"\`). While it looks messy initially, it results in fewer CSS files, zero context-switching, and smaller production file sizes because Tailwind purges any unused classes during the build process.
 
-## Optimizing for Google AdSense
+## Performance basics
 
-Getting approved for Google AdSense is surprisingly rigorous. The dreaded "Low Value Content" or "Thin Content" error is the most common hurdle for developers building portfolios. Google's crawler evaluates your site not just on code, but on consumer value.
-
-Here is the checklist to ensure your site gets approved:
-
-1. **Volume of Content:** A simple "About Me" and "Projects" page is insufficient. You need an active Blog or Articles section. I aim for at least 15-20 original articles, with each exceeding 600 words of high-quality, non-plagiarized text.
-2. **Clear Navigation:** AdSense requires an intuitive structure. Your Header must have clear links to your content.
-3. **The \`ads.txt\` file:** You must include a valid \`ads.txt\` file at the root of your public directory. This file publicly states that Google is an authorized seller of your ad inventory. 
-4. **Performance:** Google penalizes slow sites. By using Vite and purging our CSS, we ensure our Core Web Vitals (Largest Contentful Paint, First Input Delay, Cumulative Layout Shift) stay solidly in the green.
+Clear navigation, real content pages, and fast loads help both visitors and search engines understand the site.
 
 ## Conclusion
 
-Building a portfolio shouldn't just be an exercise in displaying your resume—it should be a demonstration of your technical abilities. By focusing on performance, modularity, and rich content, you create a platform that doesn't just show off your skills, but actively generates value (and potentially revenue) through platforms like AdSense.
+Building a portfolio shouldn't just be an exercise in displaying your resume—it should be a demonstration of your technical abilities, performance, and modularity.
 `
   }
 ];

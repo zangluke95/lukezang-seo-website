@@ -22,8 +22,8 @@ const ContactSection: React.FC = () => {
                 <Mail className="h-6 w-6 text-portfolio-blue mt-1" />
                 <div>
                   <h3 className="font-medium text-portfolio-navy">Email</h3>
-                  <a href="mailto:zangluke95@gmail.com" className="text-portfolio-gray hover:text-portfolio-blue transition-colors">
-                    zangluke95@gmail.com
+                  <a href="mailto:lzang@ufl.edu" className="text-portfolio-gray hover:text-portfolio-blue transition-colors">
+                    lzang@ufl.edu
                   </a>
                 </div>
               </CardContent>
@@ -37,7 +37,7 @@ const ContactSection: React.FC = () => {
                 <div>
                   <h3 className="font-medium text-portfolio-navy">Location</h3>
                   <p className="text-portfolio-gray">
-                    Millburn, NJ 07041, USA
+                    Gainesville, FL / Short Hills, NJ
                   </p>
                 </div>
               </CardContent>
@@ -74,7 +74,7 @@ const ContactSection: React.FC = () => {
             <Card className="border-none shadow-md">
               <CardContent className="p-6">
                 <h3 className="text-xl font-bold text-portfolio-navy mb-6">Send Me a Message</h3>
-                <form className="space-y-6">
+                <form className="space-y-6" action="mailto:lzang@ufl.edu" method="post" encType="text/plain">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
                       <label className="text-sm text-portfolio-gray block mb-2">Name</label>

@@ -36,6 +36,12 @@ const SkillCategory: React.FC<SkillCategoryProps> = ({ title, skills, icon, colo
 const SkillsSection: React.FC = () => {
   const skillCategories = [
     {
+      title: "Finance & Data",
+      skills: ["Microsoft Excel", "Data Analysis", "Data Visualization", "Bloomberg Market Concepts", "Microsoft Word", "Microsoft PowerPoint", "Canva"],
+      icon: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>',
+      colorClass: "bg-gradient-to-br from-emerald-500 to-emerald-700"
+    },
+    {
       title: "Languages & Frameworks",
       skills: ["Java", "Python", "Next.js", "JavaScript"],
       icon: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg>',
@@ -81,7 +87,7 @@ const SkillsSection: React.FC = () => {
           <div className="w-24 h-1 bg-portfolio-blue mx-auto mt-4"></div>
         </h2>
         <p className="section-subtitle">
-          My technical toolkit includes a diverse range of languages, Programming, and technologies
+          Finance, data, programming, and AI tools I use in research, competitions, and building products
         </p>
         
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">

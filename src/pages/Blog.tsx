@@ -7,13 +7,13 @@ export default function Blog() {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 md:pt-32 pb-16 min-h-[80vh]">
       <SEO 
         title="Blog & Articles" 
-        description="Thoughts on artificial intelligence, software engineering, and navigating high school as a tech enthusiast."
+        description="Thoughts on artificial intelligence, software engineering, and finance, AI, and building Aiosloop."
         schemaType="Blog"
         url="/blog"
       />
       <h1 className="text-4xl font-bold text-slate-900 mb-4">Articles & Insights</h1>
       <p className="text-lg text-slate-600 mb-12 border-b border-slate-200 pb-8">
-        Thoughts on artificial intelligence, software engineering, and navigating high school as a tech enthusiast.
+        Thoughts on artificial intelligence, software engineering, and finance, AI, and building Aiosloop.
       </p>
 
       <div className="space-y-12">

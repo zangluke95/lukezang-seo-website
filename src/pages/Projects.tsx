@@ -14,7 +14,7 @@ export default function Projects() {
       <h1 className="text-4xl font-bold text-slate-900 mb-4">Case Studies & Projects</h1>
       <p className="text-lg text-slate-600 mb-12 border-b border-slate-200 pb-8">
         Deep dives into the architecture, challenges, and lessons learned from building software. 
-        Google AdSense favors comprehensive project breakdowns over thin portfolio grids.
+        Comprehensive project breakdowns show the thinking behind each build.
       </p>
 
       <div className="space-y-16">

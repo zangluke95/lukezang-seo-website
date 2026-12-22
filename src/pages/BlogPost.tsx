@@ -60,7 +60,7 @@ export default function BlogPost() {
 
         <div className="bg-slate-50 p-6 rounded-lg border border-slate-200 mt-14">
           <h3 className="text-lg font-bold text-slate-900 mb-2">Advertisement Space</h3>
-          <p className="text-slate-500 text-sm">Once Google AdSense is fully approved, contextual auto-ads will appear in spaces like these.</p>
+          <p className="text-slate-500 text-sm">More articles and project write-ups are on the way.</p>
         </div>
       </div>
     </article>

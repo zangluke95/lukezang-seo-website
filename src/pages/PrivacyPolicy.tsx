@@ -34,9 +34,9 @@ export default function PrivacyPolicy() {
         <li>To monitor the usage of the site</li>
       </ul>
 
-      <h2>3. Google AdSense & Third-Party Advertising</h2>
+      <h2>3. third-party advertising services & Third-Party Advertising</h2>
       <p>
-        We use Google AdSense to display ads on some of our pages. Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of the DART cookie enables it to serve ads to our users based on their visits to our site and other sites on the Internet.
+        This site does not currently display third-party ads. If that changes, this policy will be updated first.
       </p>
       <p>
         Users may opt-out of the use of the DART cookie by visiting the Google Ad and Content Network privacy policy.

@@ -10,7 +10,7 @@ import NotFound from "./pages/NotFound";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-// New Content Pages to Fix AdSense "Low value content"
+// Content pages
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import Projects from "./pages/Projects";

@@ -18,13 +18,13 @@ export default function CookiePolicy() {
         We use first-party and third-party cookies for several reasons. Some cookies are required for technical reasons in order for our Website to operate, and we refer to these as "essential" or "strictly necessary" cookies. Other cookies enable us to track and target the interests of our users to enhance the experience on our Website securely.
       </p>
 
-      <h2>Third-Party Cookies and Advertising (Google AdSense)</h2>
+      <h2>Third-Party Cookies and Advertising (third-party advertising services)</h2>
       <p>
         Third parties serve cookies through our Website for advertising, analytics, and other purposes. 
       </p>
       <ul>
         <li>
-          <strong>Google AdSense:</strong> We partner with Google AdSense to serve ads. Google utilizes cookies to serve ads based on your prior visits to our site or other websites on the internet. 
+          <strong>third-party advertising services:</strong> This site does not currently use advertising cookies. 
         </li>
         <li>
           You may opt out of personalized advertising by visiting Google's <a href="https://www.google.com/settings/ads" target="_blank" rel="noreferrer">Ads Settings</a>.

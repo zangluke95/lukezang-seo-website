@@ -63,6 +63,20 @@ const EducationItem: React.FC<EducationProps> = ({
 const EducationSection: React.FC = () => {
   const educationItems = [
     {
+      degree: "BSBA Finance (minor Information Systems)",
+      institution: "University of Florida, Warrington College of Business",
+      location: "Gainesville, FL",
+      period: "Class of 2030",
+      gpa: "4.00 (Fall 2026 Dean's List)",
+      details: [
+        "Fall 2026 Dean's List, 4.00 GPA; ACT 36",
+        "Research Fellow, UF Digital Markets Initiative, Public Utility Research Center",
+        "Bloomberg Market Concepts certified",
+        "Relevant coursework: Analytic Geometry and Calculus I, Problem Solving Using Computer Software; Spring 2027: Calculus 2, Principles of Macroeconomics, Foundations of Business Analytics and AI",
+        "Memberships: Student Finance Group, Finance Professional Development Fundamentals, Club Tennis"
+      ]
+    },
+    {
       degree: "High School Diploma",
       institution: "Millburn High School",
       location: "Millburn, United States",
@@ -76,7 +90,7 @@ const EducationSection: React.FC = () => {
       degree: "Science Honors Program",
       institution: "The Columbia University",
       location: "New York, United States",
-      period: "Sep '25 — Present",
+      period: "Sep '25 — Jun '26",
       details: [
         "Classical and Quantum Computing Devices"
       ]

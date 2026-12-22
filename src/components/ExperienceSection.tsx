@@ -68,10 +68,78 @@ const ExperienceItem: React.FC<ExperienceProps> = ({
 const ExperienceSection: React.FC = () => {
   const experiences = [
     {
+      title: "Research Fellow",
+      company: "Digital Markets Initiative, Public Utility Research Center",
+      location: "Gainesville, FL",
+      period: "Sep 2026 — Present",
+      responsibilities: [
+        "Documented median grid-interconnection wait times rising from 18 to 61 months since 2005 by analyzing Lawrence Berkeley National Laboratory data on approximately 38,200 connection requests for an authored report section.",
+        "Supported a faculty-led regulatory research project on utility large-load tariffs for data centers by building charts comparing wait times, queue size, and reserve margins across U.S. grid regions.",
+        "Sourced county-level datasets for the team's probit model estimating the likelihood of new data-center development."
+      ],
+      skills: ["Data Analysis", "Data Visualization", "Research", "Excel"]
+    },
+    {
+      title: "Team Leader — 1st Place",
+      company: "SIFMA Foundation Stock Market Game, North Jersey Region",
+      location: "North Jersey, NJ",
+      period: "Oct 2025 — Dec 2025",
+      responsibilities: [
+        "Placed 1st of approximately 2,000 teams with a 36% simulated return over 10 weeks, leading a four-person team managing a $100,000 technology portfolio selected on revenue growth and earnings momentum.",
+        "Tracked weekly performance against benchmark indices and rebalanced holdings after each earnings release."
+      ],
+      skills: ["Portfolio Management", "Equity Research", "Team Leadership"]
+    },
+    {
+      title: "Team Leader — 1st Place",
+      company: "Financial Planning Academy National Case Competition",
+      location: "Wayne, NJ",
+      period: "Jul 2023 — Aug 2023",
+      responsibilities: [
+        "Won 1st place of seven teams, leading a five-person team through a comprehensive client financial plan and presenting final recommendations to judges.",
+        "Built a plan toward a $5.6M retirement goal for a case client carrying $463K+ in debt, structuring debt repayment, insurance, housing, and a cash-flow budget.",
+        "Projected $5.7M by age 65 by modeling a 401(k) strategy with 7% contributions and an employer match."
+      ],
+      skills: ["Financial Planning", "Case Analysis", "Presentation"]
+    },
+    {
+      title: "Team Member",
+      company: "Leadership Development Program, Warrington College of Business",
+      location: "Gainesville, FL",
+      period: "Sep 2026 — Nov 2026",
+      responsibilities: [
+        "Recruited volunteers and raised donations for Jungle Friends Primate Sanctuary through tabling and flyer outreach.",
+        "Co-developed and delivered the team's final presentation on project results and community engagement."
+      ],
+      skills: ["Leadership", "Community Engagement", "Presentation"]
+    },
+    {
+      title: "Intern",
+      company: "Beyond Young Academy",
+      location: "Millburn, NJ",
+      period: "Sep 2025 — Jun 2026",
+      responsibilities: [
+        "Coordinated makeup-class scheduling and follow-up with parents of approximately 30 students, keeping records current by digitizing daily attendance in Microsoft Excel.",
+        "Promoted enrollment at a Pre-K–Grade 10 academy with posters, ads, and social media content built in Canva."
+      ],
+      skills: ["Client Service", "Excel", "Canva", "Operations"]
+    },
+    {
+      title: "Summer Tennis Camp Coach",
+      company: "Centercourt Athletic Club of Chatham",
+      location: "Chatham, NJ",
+      period: "Summers 2024 — 2026",
+      responsibilities: [
+        "Earned private-lesson clients through positive parent feedback while teaching approximately 25 campers ages 4–8 each week.",
+        "Maintained zero safety incidents across approximately 100 campers per summer by enforcing on-court safety protocols."
+      ],
+      skills: ["Coaching", "Client Service", "Leadership"]
+    },
+    {
       title: "Curiosity & Academic Drive",
       company: "Millburn High School",
       location: "Millburn NJ, United States",
-      period: "Sep '22 — Present",
+      period: "Sep '22 — Jun '26",
       responsibilities: [
         "Rigorous coursework with AP depth and Columbia SHP enrichment, reflecting curiosity, persistence, and high academic standards.",
         "Applied advanced AI knowledge and courage to tackle real-world challenges, mastering the latest AI agent concepts and staying at the forefront of innovation.",
@@ -81,9 +149,9 @@ const ExperienceSection: React.FC = () => {
     },
     {
       title: "Leadership in Music & Sports",
-      Org: "Millnurn High School, NJYS, and All-State Ensembles",
+      company: "Millburn High School, NJYS, and All-State Ensembles",
       location: "New Jersey, USA",
-      period: "Sep '22 — Present",
+      period: "Sep '22 — Jun '26",
       responsibilities: [
         "Clarinetist with eight years of study and NJMEA All-State recognition, performing to inspire collaboration and belonging.",
         "Ten-year tennis player and team captain, demonstrating persistence, sportsmanship, and coaching leadership.",
@@ -96,7 +164,7 @@ const ExperienceSection: React.FC = () => {
       title: "Service, Mentorship & Community Impact",
       company: "Zoo, Guardians of the Generations, and Local Tennis Clubs",
       location: "New Jersey, NJ, USA",
-      period: "Sep '22 — Present",
+      period: "Sep '22 — Jun '26",
       responsibilities: [
         "400+ volunteer hours across zoo education, youth coaching, and digital literacy programs for seniors.",
         "Founder of Guardians of the Generations, a nonprofit initiative teaching seniors scam prevention and technology confidence.",
@@ -118,10 +186,10 @@ const ExperienceSection: React.FC = () => {
           <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mr-4">
             <Briefcase className="h-8 w-8 text-portfolio-blue" />
           </div>
-          <h2 className="section-title mb-0">High School Highlights</h2>
+          <h2 className="section-title mb-0">Experience</h2>
         </div>
         <p className="section-subtitle">
-          My journey through academic and industry roles, building expertise in teaching, research, and practical application development
+          Finance, research, leadership, and client-service experience — from UF research and national competitions to coaching and community work
         </p>
         
         <div className="mt-16 timeline-container">

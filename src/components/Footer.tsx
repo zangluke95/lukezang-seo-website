@@ -29,10 +29,10 @@ const Footer: React.FC = () => {
           <div>
             <h2 className="text-2xl font-bold mb-4">Luke Zang</h2>
             <p className="text-gray-300 max-w-lg">
-              A curious and passionate student at Millburn High School, deeply
-              fascinated by the world of computer engineering. I'm driven by a
-              love for learning and a desire to understand how technology can be
-              used to create, connect, and care for others.
+              Finance student at the University of Florida's Warrington
+              College of Business (Class of 2030) and founder of{" "}
+              <a href="https://aiosloop.com" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white">Aiosloop</a>,
+              building websites and AI agents for small businesses.
             </p>
           </div>
 
@@ -153,7 +153,7 @@ const Footer: React.FC = () => {
               </svg>
             </a>
             <a
-              href="mailto:zangluk95@gmail.com"
+              href="mailto:lzang@ufl.edu"
               className="text-gray-400 hover:text-white transition-colors"
             >
               <svg

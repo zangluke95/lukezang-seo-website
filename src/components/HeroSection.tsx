@@ -63,7 +63,7 @@ const HeroSection: React.FC = () => {
         <div className="flex flex-col md:flex-row items-center">
           <div className="w-full md:w-3/5 md:pr-8 text-center md:text-left">
             <div className="mb-2 inline-block text-sm font-semibold px-3 py-1 rounded-full bg-blue-100 text-portfolio-blue animate-fade-in">
-              Tech Innovator & Lifelong Learner
+              UF Warrington Finance '30 · Dean's List 4.00
             </div>
             <h1
               ref={nameRef}
@@ -72,13 +72,12 @@ const HeroSection: React.FC = () => {
               Luke Zang
             </h1>
             <h2 className="text-lg sm:text-xl md:text-2xl text-portfolio-blue font-medium mb-6 animate-fade-in animation-delay-300">
-              Student Technologist | Exploring AI & Computer Engineering
+              Finance student at the University of Florida | Founder, Aiosloop
             </h2>
             <p className="text-portfolio-gray text-base sm:text-lg mb-8 max-w-lg mx-auto md:mx-0 animate-fade-in animation-delay-500">
-              Aspiring computer scientist and innovator with experience in AI,
-              web development, and automation. Passionate about building
-              technologies that connect people and make the world smarter and
-              kinder.
+              I study finance at UF's Warrington College of Business and run{" "}
+              <a href="https://aiosloop.com" target="_blank" rel="noopener noreferrer" className="text-portfolio-blue font-medium hover:underline">Aiosloop</a>,
+              where I build websites and AI agents for small businesses.
             </p>{" "}
             <div className="flex flex-wrap gap-4 justify-center md:justify-start animate-fade-in animation-delay-700">
               <Button
@@ -103,6 +102,9 @@ const HeroSection: React.FC = () => {
                 >
                   View Projects
                 </a>
+              </Button>
+              <Button variant="outline" asChild className="border border-portfolio-blue text-portfolio-blue hover:bg-blue-50 transition-all hover:translate-y-[-3px]">
+                <a href="https://aiosloop.com" target="_blank" rel="noopener noreferrer">Visit Aiosloop</a>
               </Button>
             </div>
             <div className="mt-8 flex items-center justify-center md:justify-start space-x-5 animate-fade-in animation-delay-1000">
@@ -137,7 +139,7 @@ const HeroSection: React.FC = () => {
                 </svg>
               </a>
               <a
-                href="mailto:zangluk95@gmail.com"
+                href="mailto:lzang@ufl.edu"
                 className="text-portfolio-gray hover:text-portfolio-blue transition-all transform hover:scale-110"
               >
                 <svg

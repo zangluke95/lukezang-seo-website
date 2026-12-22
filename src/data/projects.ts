@@ -14,12 +14,12 @@ export const projects: Project[] = [
     category: 'Artificial Intelligence',
     title: 'AI Business Analyzer: Architecture, Prompt Design & Full Stack Integration',
     description: 'A deep dive into building an automated business analysis tool utilizing large language models to dissect marketing strategies and generate actionable insights.',
-    resultsSummary: 'Analyzed 50+ local businesses, generating automated technical SEO and marketing reports that led to a 300% increase in outreach response rates.',
+    resultsSummary: 'Built an automated tool that generates technical SEO and marketing reports for local businesses from a single URL.',
     tags: ['React', 'TypeScript', 'OpenAI API', 'Node.js', 'Prompt Engineering'],
     content: `
 ## The Problem: Scaling Business Outreach
 
-When running a local agency or offering consulting services as a high school student, establishing credibility is the hardest part. You are competing against established professionals. Standard cold-email outreach ("Hi, I can build your website") yields conversion rates of less than 1%. 
+When running a local agency or offering consulting services as a young founder, establishing credibility is the hardest part. You are competing against established professionals. Standard cold-email outreach ("Hi, I can build your website") yields conversion rates of less than 1%. 
 
 I realized that to get attention, I needed to provide **upfront, personalized value** before ever asking for a meeting. But manually researching a business, analyzing their web presence, auditing their SEO, and writing a comprehensive report took 2-3 hours per prospect. 
 
@@ -76,17 +76,16 @@ Many modern sites block basic HTTP scraping. Transitioning to a headless browser
 
 ## Results & Lessons Learned
 
-Deploying this tool transformed my outreach completely. Instead of sending generic emails, I utilized my script to generate 50 highly personalized, 5-page PDF reports for local businesses in an afternoon. 
+Instead of sending generic emails, I used the tool to generate personalized PDF audit reports for local businesses.
 
-- **Quantitative Result:** Open rates increased from 15% to 42%. Response rates jumped from <1% to nearly 8% when an AI-generated audit was attached.
-- **Qualitative Lesson:** I learned that AI is not a substitute for domain knowledge. The AI could only generate a good report because I spent time learning what actually constitutes good SEO and feeding those strict constraints into the system prompt. Software engineering is increasingly about orchestrating AI to do the heavy lifting of your own expertise.
+- **Lesson:** I learned that AI is not a substitute for domain knowledge. The AI could only generate a good report because I spent time learning what actually constitutes good SEO and feeding those strict constraints into the system prompt. Software engineering is increasingly about orchestrating AI to do the heavy lifting of your own expertise.
 `
   },
   {
     id: 'cybersecurity-education-platform',
     title: 'Architecting a Cybersecurity Educational Sandbox for High Schools',
-    excerpt: 'Building safe, isolated web environments to teach students the fundamentals of SQL injection, XSS, and network security without compromising school infrastructure.',
-    resultsSummary: 'Successfully deployed across 2 classrooms, providing hands-on penetration testing experience to over 60 students in a fully sandboxed environment.',
+    description: 'Building safe, isolated web environments to teach students the fundamentals of SQL injection, XSS, and network security without compromising school infrastructure.',
+    resultsSummary: 'Built a fully sandboxed, hands-on penetration-testing environment for teaching cybersecurity fundamentals safely.',
     category: 'Cybersecurity',
     tags: ['Docker', 'Express', 'Security', 'Education'],
     content: `
@@ -135,10 +134,29 @@ I had to implement an automated garbage collection script (a simple Node cron jo
 
 ## Results & Lessons Learned
 
-Deploying this platform was one of my proudest high school achievements.
-- Over 60 students participated in the introductory cybersecurity module using this tool.
+Building this platform was one of my proudest early achievements.
 - Seeing the "Aha!" moment when a student successfully executes their first payload and understands *why* it works is incredibly rewarding.
 - From an engineering perspective, I gained a profound understanding of containerization, network namespaces in Linux, and secure API design. When you have to build applications that are intentionally broken, you learn exactly what is required to build them correctly.
+`
+  }
+  ,
+  {
+    id: 'aiosloop',
+    category: 'Business',
+    title: 'Aiosloop: Websites and AI Agents for Small Businesses',
+    description: 'I founded and run Aiosloop, an AI agency that builds websites and AI agents for small businesses — practical tools, plain pricing, live at aiosloop.com.',
+    resultsSummary: 'Live business at https://aiosloop.com — starter websites, landing pages, email audits, and AI chat agents for small businesses.',
+    tags: ['Aiosloop', 'AI Agents', 'Websites', 'Small Business'],
+    content: `
+## Aiosloop
+
+I founded and run [Aiosloop](https://aiosloop.com), where I build websites and AI agents for small businesses.
+
+- Starter websites and landing pages that help a shop get found and get calls
+- AI chat agents that answer customer questions on the website
+- Email audits for stores that want more sales from the list they already have
+
+Visit [aiosloop.com](https://aiosloop.com) to see services and pricing.
 `
   }
 ];
